@@ -1,0 +1,32 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration {
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('requisition_hirings', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('requisition_id')->constrained('requisitions')->onDelete('cascade');
+            $table->string('job_title');
+            $table->decimal('salary_min', 16, 2)->nullable();
+            $table->decimal('salary_max', 16, 2)->nullable();
+            $table->enum('employment_type', ['full-time', 'contract', 'intern', 'freelance'])->default('full-time');
+            $table->boolean('laptop_required')->default(false);
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('requisition_hirings');
+    }
+};

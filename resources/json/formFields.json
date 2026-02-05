@@ -1,0 +1,62 @@
+[
+    {
+        "field_type": "Text Field",
+        "type": "text",
+        "placeholder": "",
+        "required": true
+    },
+    {
+        "field_type": "Date",
+        "type": "date",
+        "placeholder": "",
+        "required": true
+    },
+    {
+        "field_type": "Date Time",
+        "type": "datetime-local",
+        "placeholder": "",
+        "required": true
+    },
+    {
+        "field_type": "Parent Options",
+        "type": "select",
+        "placeholder": "",
+        "model": "CustomOption",
+        "required": true
+    },
+    {
+        "field_type": "Authorized By",
+        "type": "select",
+        "placeholder": "",
+        "model": "User",
+        "required": true
+    },
+    {
+        "field_type": "File",
+        "type": "file",
+        "placeholder": "",
+        "required": true
+    },
+    {
+        "field_type": "Test Area",
+        "type": "textarea",
+        "placeholder": "",
+        "required": true
+    },
+    {
+        "field_type": "Rich Text",
+        "type": "richtext",
+        "placeholder": "",
+        "required": true,
+        "library": "tinymceText"
+    },
+    {
+        "field_type": "Multiple Text",
+        "type": "text",
+        "placeholder": "",
+        "required": true
+    }
+]
+
+
+
